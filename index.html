@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120b0b">
+  <title>CHETO PANEL | Gaming Digital Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">C</span><span>CHETO <b>PANEL</b><small>GAMING DIGITAL STORE</small></span></a>
+    <a class="support-link" href="https://t.me/Chetohacks_bot" target="_blank" rel="noreferrer">Telegram Support ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO CHETO PANEL</p>
+      <h1>Level up your <span>game.</span></h1>
+      <p class="hero-copy">Digital gaming products, simple packages, and friendly support.</p>
+      <a class="gold-button" href="#products">Explore products</a>
+    </section>
+
+    <section class="trust-row" aria-label="Store features">
+      <div><strong>INSTANT</strong><span>Order request</span></div>
+      <div><strong>SECURE</strong><span>Checkout preview</span></div>
+      <div><strong>SUPPORT</strong><span>Telegram help</span></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">SHOP COLLECTION</p><h2>Our products</h2></div>
+        <p class="muted">Choose a game and package</p>
+      </div>
+      <nav class="filters" aria-label="Product categories">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="carrom">Carrom Pool</button>
+        <button class="filter" data-filter="8ball">8 Ball Pool</button>
+        <button class="filter" data-filter="other">Other</button>
+      </nav>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="checkout-section" id="checkout">
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Cart <span id="cart-count">(0)</span></h2>
+        <div id="cart-items" class="cart-items"><p class="muted">Your cart is empty. Add a package to get started.</p></div>
+      </div>
+      <aside class="checkout-card">
+        <h3>Order summary</h3>
+        <div class="summary-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+        <div class="summary-line total"><span>Total</span><strong id="total">₹0</strong></div>
+        <button class="gold-button full" id="checkout-button">Continue to checkout</button>
+        <p class="tiny-note">This starter checkout is a preview only. No payment is collected.</p>
+      </aside>
+    </section>
+
+    <section class="notice">
+      <h2>Need help with an order?</h2>
+      <p>Contact our support team on Telegram before making a payment.</p>
+      <a class="outline-button" href="https://t.me/Chetohacks_bot" target="_blank" rel="noreferrer">Contact support ↗</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> CHETO PANEL</span><span>Gaming digital products</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
